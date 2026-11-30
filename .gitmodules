@@ -1,0 +1,9 @@
+[submodule "fun-ui"]
+	path = fun-ui
+	url = https://github.com/thisissevenpoints/fun-ui-fpc-port.git
+[submodule "z-data"]
+	path = z-data
+	url = https://github.com/Funlang/z-data.git
+[submodule "WebView4Delphi"]
+	path = WebView4Delphi
+	url = https://github.com/salvadordf/WebView4Delphi.git
