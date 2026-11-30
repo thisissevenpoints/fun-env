@@ -1,0 +1,16 @@
+{
+  "name": "fun-engine-ts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test test/*.test.js",
+    "oracle": "npm run build && node tools/oracle.js",
+    "ontology:check": "npm run build && node tools/ontology-check.js"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.3"
+  }
+}

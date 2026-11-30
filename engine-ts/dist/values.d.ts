@@ -1,0 +1,17 @@
+import type { FunClass, FunFunction, FunList, FunNative, FunObject, FunRegex, FunTime, FunValue } from "./types.js";
+export declare function isList(value: FunValue): value is FunList;
+export declare function isObject(value: FunValue): value is FunObject;
+export declare function isClass(value: FunValue): value is FunClass;
+export declare function isFunction(value: FunValue): value is FunFunction;
+export declare function isNative(value: FunValue): value is FunNative;
+export declare function isTime(value: FunValue): value is FunTime;
+export declare function isRegex(value: FunValue): value is FunRegex;
+export declare function makeList(items?: FunValue[], named?: Map<string, FunValue>, isMap?: boolean): FunList;
+export declare function listValues(value: FunList): FunValue[];
+export declare function listEntries(value: FunList): Array<[string | number, FunValue]>;
+export declare function funTruthy(value: FunValue): boolean;
+export declare function funToNumber(value: FunValue): number;
+export declare function funToInteger(value: FunValue): number;
+export declare function funEquals(left: FunValue, right: FunValue): boolean;
+export declare function funToString(value: FunValue): string;
+export declare function funToJson(value: FunValue): unknown;
