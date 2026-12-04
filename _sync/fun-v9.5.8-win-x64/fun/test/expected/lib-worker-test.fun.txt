@@ -1,1 +1,0 @@
-SKIP worker: funcmd-mt not in use
