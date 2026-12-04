@@ -1,0 +1,62 @@
+port > 0: True
+get 200: True
+get body: True
+order1: A><A
+param 200: True
+param json: True
+missing 404: True
+extra-seg 404: True
+head 405: True
+head allow: True
+post echo: True
+del 405: True
+order after 405: A><AA><AA><AA><AA><AA><AA><A
+api no-token 401: True
+order after 401: A><AA><AA><AA><AA><AA><AA><AA>a><A
+api token 200: True
+api body: True
+order after 200: A><AA><AA><AA><AA><AA><AA><AA>a><AA>a><a<A
+static 200: True
+static ctype: True
+static body: True
+static miss 404: True
+traversal 404: True
+boom 500: True
+boom message: True
+query decoded: True
+query fresh: True
+form decoded: True
+cookies parsed: True
+cookie set sid: True
+cookie set theme: True
+cookie cleared: True
+multi header: True
+bad header 500: True
+bad header message: True
+auth ok 200: True
+auth user: True
+auth role: True
+auth missing 401: True
+auth challenge: True
+auth wrong 401: True
+auth blocked 403: True
+auth blocked header: True
+auth blocked body: True
+auth optional anonymous: True
+auth optional user: True
+auth optional bad 401: True
+auth parse-only empty: True
+auth parse-only user: True
+auth malformed 401: True
+auth lower scheme 200: True
+auth colon pass 200: True
+auth colon user: True
+auth default true 200: True
+auth default user: True
+auth default scheme: True
+auth custom 401: True
+auth custom challenge: True
+auth custom body: True
+addr ip:port: True
+addr :port: True
+ok

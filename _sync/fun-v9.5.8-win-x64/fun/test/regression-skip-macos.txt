@@ -1,0 +1,24 @@
+# Tests skipped on macOS (fun/test/run-linux-regression.sh reads this when
+# PLATFORM=macos). One per line: name<TAB>reason. Blank lines and # lines are
+# ignored. Everything not listed here must pass against fun/test/expected/
+# (shared) or fun/test/expected/macos/ (host-specific snapshot).
+#
+# Most entries are Linux-only by design - they bind libc.so.6 / libX.so.N, read
+# /proc, or use x86-64 executable memory. See art/notes/macos-port.md for the
+# port status. When one of these becomes available on macOS (or gets a host
+# branch + a macOS snapshot), remove it from this list.
+#
+# --- Linux libc.so.6 / .so probes (no macOS name yet) ---------------------
+raw-address-getapi.fun	Linux .so helper + atoi/raw-address probe
+lib-os-dispatch-prototype.fun	Linux libc.so.6 backend prototype
+libc-outbuf.fun	Linux libc.so.6 out-buffer probe
+ffi-libc-fallback.fun	Linux musl/soname name-resolution probe
+# --- FFI suite -----------------------------------------------------------
+# The ffi-*.fun tests are host-aware now (LibC()/DyLib() from lib-host, and
+# libffitest is built as .dylib by fun/test/ffi/build.sh), so they run on macOS
+# too. If getapi/ABI breaks on Darwin, they fail here rather than being hidden.
+# --- native code generation (not ported to macOS) -------------------------
+lib-jit-test.fun	JIT backend is Windows/Linux only
+lib-asm-lnx.fun	Linux x86-64 executable memory
+lib-asm-x64.fun	x86-64 assembly backend (no arm64 macOS support)
+fractal-asm-x64.fun	x86-64 assembly backend
