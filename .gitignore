@@ -1,15 +1,9 @@
-# WebView2 runtime cache
+# caches / scratch / backups
 CustomCache/
-# Lazarus/FPC build artifacts
+_backup*/
+_sync/
 *.o
 *.ppu
 *.or
 *.a
 *.rsj
-*.compiled
-fun-ui/src/prj/lib.wv2/libwv2.dll
-# downloads / scratch
-fun.zip
-_sync/
-_backup*/
-_sync/
